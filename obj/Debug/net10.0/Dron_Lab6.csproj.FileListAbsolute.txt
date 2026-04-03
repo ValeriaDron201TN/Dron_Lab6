@@ -1,0 +1,14 @@
+D:\Dron_Lab6\bin\Debug\net10.0\Dron_Lab6.exe
+D:\Dron_Lab6\bin\Debug\net10.0\Dron_Lab6.deps.json
+D:\Dron_Lab6\bin\Debug\net10.0\Dron_Lab6.runtimeconfig.json
+D:\Dron_Lab6\bin\Debug\net10.0\Dron_Lab6.dll
+D:\Dron_Lab6\bin\Debug\net10.0\Dron_Lab6.pdb
+D:\Dron_Lab6\obj\Debug\net10.0\Dron_Lab6.GeneratedMSBuildEditorConfig.editorconfig
+D:\Dron_Lab6\obj\Debug\net10.0\Dron_Lab6.AssemblyInfoInputs.cache
+D:\Dron_Lab6\obj\Debug\net10.0\Dron_Lab6.AssemblyInfo.cs
+D:\Dron_Lab6\obj\Debug\net10.0\Dron_Lab6.csproj.CoreCompileInputs.cache
+D:\Dron_Lab6\obj\Debug\net10.0\Dron_Lab6.dll
+D:\Dron_Lab6\obj\Debug\net10.0\refint\Dron_Lab6.dll
+D:\Dron_Lab6\obj\Debug\net10.0\Dron_Lab6.pdb
+D:\Dron_Lab6\obj\Debug\net10.0\Dron_Lab6.genruntimeconfig.cache
+D:\Dron_Lab6\obj\Debug\net10.0\ref\Dron_Lab6.dll
